@@ -1,0 +1,2560 @@
+CASE_10193 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10527 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10915 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10400 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10650 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10606 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10364 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10667 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10985 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10263 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10454 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10236 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10377 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10612 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10589 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10964 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10343 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10894 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10685 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10246 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10488 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10597 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10719 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10932 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10815 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10440 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10340 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10681 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10437 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10369 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10596 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10265 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10499 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10868 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10430 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10342 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10396 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10722 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10564 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10477 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10464 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10785 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10268 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10924 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10362 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10108 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10417 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10136 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10155 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10545 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10841 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10823 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10383 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10237 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10490 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10840 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10637 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10989 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10492 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10147 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10659 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10622 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10124 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10353 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10242 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10582 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10827 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1012 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10847 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10292 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10245 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1077 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10920 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10933 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10390 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10275 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10858 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10408 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10556 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10351 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10748 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_106 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1072 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10783 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10481 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10981 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10128 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10103 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10388 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10279 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10701 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10752 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10525 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10766 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10947 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10882 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10641 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1069 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10889 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10700 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10459 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10233 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10743 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10844 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10649 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10639 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10849 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10972 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10576 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10796 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10789 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10771 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10824 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10923 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_101000 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10646 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10429 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10715 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10162 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10330 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1084 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10365 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10703 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10324 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1023 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10588 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10812 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1039 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10515 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10983 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10249 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10881 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10264 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10561 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10232 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10526 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10797 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10497 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1056 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10678 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1099 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10135 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10694 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10835 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10618 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10328 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10274 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10240 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10935 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10199 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1029 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10643 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10463 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10376 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10139 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1028 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10662 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10572 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1020 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10778 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10179 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10555 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10415 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10642 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10611 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10385 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10258 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10610 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10140 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10455 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10834 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10908 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10332 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10171 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10996 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10270 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10998 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10198 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10378 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10677 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10434 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10486 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10393 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10127 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10462 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10535 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10863 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10251 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10904 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10174 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10702 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10629 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10892 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10333 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10905 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10880 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10899 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10965 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10960 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10419 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10762 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10119 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10163 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10720 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10984 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10152 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10188 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10110 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10471 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10457 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10547 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10148 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10712 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10811 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10537 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1031 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1081 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10917 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10790 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10708 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10562 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10224 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10234 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10745 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10382 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10374 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10818 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10709 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10446 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10266 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10276 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10581 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1079 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10621 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10311 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10626 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1098 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10973 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10283 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10693 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10346 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10192 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10512 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10379 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10883 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10655 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10424 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10993 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_101 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10329 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10850 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1070 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10447 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10441 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10425 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10470 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10422 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10721 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10102 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10780 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10929 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10810 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10518 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10817 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10658 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10912 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10123 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10736 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10500 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10427 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10568 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10519 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10250 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10287 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10239 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10922 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10888 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10764 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10345 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10508 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10414 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10710 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10768 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10546 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10974 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10520 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10487 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1026 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10942 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10716 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10586 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10449 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10601 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10126 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10460 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10341 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1035 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10392 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10134 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10943 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10261 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10356 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10350 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10259 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10670 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10953 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10619 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10958 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10197 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10190 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10202 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10445 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1096 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10714 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10854 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10542 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10354 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10926 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10937 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10313 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10381 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1016 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10432 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10798 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10633 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10534 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1083 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10656 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10949 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10121 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1088 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10187 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10675 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10200 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10458 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10387 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1095 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10979 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10809 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10529 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10861 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10167 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10540 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10225 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10337 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10697 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10186 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1060 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10948 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10988 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10952 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10866 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10837 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10111 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10160 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10157 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10696 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10156 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10194 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10229 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10185 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1097 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10814 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10992 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10493 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10105 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1018 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10504 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10784 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10777 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10867 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10640 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10976 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10734 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10726 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10781 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10421 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10380 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10955 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10530 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10116 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10145 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10941 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10632 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10498 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10273 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1051 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10603 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10394 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10206 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10339 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10682 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10819 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1037 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10295 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10522 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1062 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_105 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10944 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10770 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10201 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10220 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10115 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10688 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10614 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10418 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10560 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10692 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10945 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10862 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10683 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10991 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1053 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1067 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10727 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10253 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10180 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10357 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10746 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10707 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10804 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1032 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10423 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10571 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10154 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10435 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10665 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10843 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10448 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10891 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10559 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10554 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1094 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10319 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10616 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10465 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10865 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10931 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10543 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10936 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10903 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1013 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10594 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1052 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10326 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1021 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10321 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10615 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10230 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1045 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10851 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10713 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1046 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10772 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10317 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10277 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10860 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10404 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10272 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1078 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10927 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10151 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10271 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10673 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10968 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10223 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10443 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10133 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10544 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10855 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10149 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10428 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1011 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10312 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10142 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10654 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10836 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10386 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10593 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10806 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10934 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10788 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10803 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10930 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10826 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10256 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10671 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10565 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10373 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10987 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10122 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1042 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10620 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10551 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10137 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10226 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10631 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10222 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10592 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10733 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10910 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10536 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10146 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10689 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10684 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1065 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10914 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10916 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1010 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10204 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10749 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10401 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10584 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10348 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10496 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10442 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10624 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10994 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10962 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10453 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1087 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10730 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10403 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10208 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10531 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10303 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10409 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10158 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10970 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10738 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10214 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10698 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10100 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10217 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1022 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10511 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_103 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10288 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1080 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10483 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10838 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10664 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10763 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10583 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10782 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10959 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10875 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10704 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1040 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10940 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10153 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10754 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10352 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10711 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10907 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10829 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1047 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10209 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10452 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10795 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10132 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10769 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10919 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10644 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10505 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10510 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10318 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10723 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10909 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10753 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10506 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1086 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10294 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10751 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10570 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10605 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10765 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10524 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10476 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10807 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10257 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10787 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10235 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10175 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1066 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10389 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10334 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10402 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1043 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10507 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10420 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10431 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10928 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10982 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10248 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10159 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10825 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10468 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10628 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10674 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10129 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10297 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10323 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1075 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10986 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10532 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1054 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10946 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10846 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10755 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10300 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10975 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10451 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10717 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10114 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10104 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10786 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10911 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10832 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10325 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1025 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_1027 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10569 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10737 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10397 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10636 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10474 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10143 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10335 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10820 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10808 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10676 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10609 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10118 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10913 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10896 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10307 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10580 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10921 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
+CASE_10901 | NEW | low | artifacts=0
+------------------------------------------------
+Artifacts:
+
