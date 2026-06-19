@@ -1,8 +1,7 @@
 import os
-from enum import Enum
+from enum import Enum, StrEnum
 import requests
 from dotenv import load_dotenv
-
 
 load_dotenv()
 
@@ -14,7 +13,6 @@ headers = {
 
 response = requests.get(API_URL, headers=headers, timeout=10)
 print("Status:", response.status_code)
-
 
 if response.status_code != 200:
     print("Request failed:", response.text[:200])
@@ -52,15 +50,23 @@ class CaseStatus(Enum):
     FALSE_POSITIVE = "FALSE_POSITIVE"
 
 
+class ArtifactType(StrEnum):
+    FILE_HASH = "file_hash"
+    IP = "ip"
+    DOMAIN = "domain"
+    INDICATOR = "indicator_type"
+
+
 class Artifact:
     def __init__(self, raw: dict):
         self.raw = raw
 
         self.case_id = raw.get("case_id", "UNKNOWN CASE")
-        self.indicator_type = raw.get("indicator_type", "UNKNOWN")
+        self.indicator_type = ArtifactType(raw.get(
+            "indicator_type", "UNKNOWN INDICATOR_TYPE"))
         self.domain = raw.get("domain", "UNKNOWN DOMAIN")
         self.ip = raw.get("ip", "UNKNOWN IP")
-        self.file_hash = raw.get("file_hash", "UNKNOWN FILE HASH")
+        self.file_hash = raw.get("file_hash", "UNKNOWN FILE_HASH")
         self.comment = raw.get("comment", "UNKNOWN COMMENT")
 
     def is_internal_ip(self) -> bool:
@@ -99,7 +105,7 @@ class Case:
         # LOW otherwise
 
         has_hash = any(a.artifact_type in [
-                       "file_hash", "hash", "sha256"] for a in self.artifacts)
+            "file_hash", "hash", "sha256"] for a in self.artifacts)
         if has_hash:
             self.severity = Severity.HIGH
             return
